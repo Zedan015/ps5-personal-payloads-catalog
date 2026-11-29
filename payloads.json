@@ -50,6 +50,14 @@
       "url": "https://github.com/StonedModder/Prospero-Menu/releases/download/v1.1.0/ProsperoMenu.elf"
     },
     {
+      "id": "sub0x00001-octet",
+      "name": "octet",
+      "description": "8BitDo Ultimate 2C and 8BitDo USB Wireless Adapter 2 as extra DualSense pads on a jailbroken PS5 (tested on 13.60). Also any Bluetooth pad through the adapter (DualSense, Switch Pro, GameSir G8...), Xbox 360 Wireless Receiver (pad or wheel), wired XInput and Switch Pro on USB. Rumble in PS4 games, up to 4 pads, settings page. Formerly padbridge.",
+      "filename": "octet-2.1.0.elf",
+      "version": "2.1.0",
+      "url": "https://github.com/sub0x00001/octet/releases/download/v2.1.0/octet-2.1.0.elf"
+    },
+    {
       "id": "tsuramatsu1-apr-emu-updater",
       "name": "apr-emu-updater",
       "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
