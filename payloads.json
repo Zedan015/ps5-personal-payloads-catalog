@@ -18,6 +18,14 @@
       "url": "https://github.com/aydencharles/onionHEN/releases/download/v0.9.0/OnionHEN.elf"
     },
     {
+      "id": "hsgod-ps5-fpsunlocker-gta6",
+      "name": "ps5-fpsunlocker-gta6",
+      "description": "Unlock FPS on Vice City for jailbroken PS5 [.elf]",
+      "filename": "GTAVI.UnlockFPS_v1.18.elf",
+      "version": "1.18",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.18/GTAVI.UnlockFPS_v1.18.elf"
+    },
+    {
       "id": "imanrep-fc27squadupdater",
       "name": "fc27squadupdater",
       "description": "FC27 Squad Updater [PPSA34015]",
