@@ -80,6 +80,14 @@
       "filename": "Prefbar_V0.3.1.elf",
       "version": "0.3.1",
       "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf"
+    },
+    {
+      "id": "zizc3-vi-patch",
+      "name": "VI-Patch",
+      "description": "VI patches for PS5",
+      "filename": "vi-patch.elf",
+      "version": "1.6",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.6/vi-patch.elf"
     }
   ]
 }
