@@ -58,6 +58,14 @@
       "url": "https://github.com/sub0x00001/octet/releases/download/v2.1.0/octet-2.1.0.elf"
     },
     {
+      "id": "swordpdf-ps5-mvfg",
+      "name": "ps5-mvfg",
+      "description": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
+      "filename": "baseps5.elf",
+      "version": "0.2",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.2/baseps5.elf"
+    },
+    {
       "id": "tsuramatsu1-apr-emu-updater",
       "name": "apr-emu-updater",
       "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
