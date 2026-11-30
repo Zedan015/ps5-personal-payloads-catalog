@@ -21,9 +21,9 @@
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
       "description": "Unlock FPS on Vice City for jailbroken PS5, better than ever before [.elf]",
-      "filename": "GTAVI.UnlockFPS_v1.20.elf",
-      "version": "1.20",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.20/GTAVI.UnlockFPS_v1.20.elf"
+      "filename": "GTAVI.UnlockFPS_v1.21.elf",
+      "version": "1.21",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.21/GTAVI.UnlockFPS_v1.21.elf"
     },
     {
       "id": "imanrep-fc27squadupdater",
@@ -78,8 +78,8 @@
       "name": "ps5-mvfg",
       "description": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
       "filename": "auto-baseps5.elf",
-      "version": "0.3",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.3/auto-baseps5.elf"
+      "version": "0.5",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/auto-baseps5.elf"
     },
     {
       "id": "tsuramatsu1-apr-emu-updater",
