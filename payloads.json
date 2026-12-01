@@ -20,10 +20,10 @@
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
-      "description": "Unlock FPS on Vice City for jailbroken PS5, better than ever before [.elf]",
-      "filename": "GTAVI.UnlockFPS_v1.21.elf",
-      "version": "1.21",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.21/GTAVI.UnlockFPS_v1.21.elf"
+      "description": "Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "filename": "GTAVI.UnlockFPS_v1.30.elf",
+      "version": "1.30",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf"
     },
     {
       "id": "imanrep-fc27squadupdater",
@@ -38,8 +38,8 @@
       "name": "LPZ-Framegen",
       "description": "Frame generation for GTA VI on a jailbroken base PS5: 30 -> 60 FPS with MihawkGen + Guard",
       "filename": "lpz_framegen.elf",
-      "version": "1.1.1",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.1.1/lpz_framegen.elf"
+      "version": "1.2.1",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.2.1/lpz_framegen.elf"
     },
     {
       "id": "notmaj0r-prosperomgr",
@@ -102,8 +102,8 @@
       "name": "VI-Patch",
       "description": "VI patches for PS5",
       "filename": "vi-patch.elf",
-      "version": "1.7.5",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.7.5/vi-patch.elf"
+      "version": "1.8",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.8/vi-patch.elf"
     }
   ]
 }
