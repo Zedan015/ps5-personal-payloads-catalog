@@ -7,15 +7,17 @@
       "description": "PS5 instance of tailscale",
       "filename": "ps5tailscale-v1.0.3.elf",
       "version": "1.0.3-beta",
-      "url": "https://github.com/atreus04-GG/ps5tailscale/releases/download/v1.0.3-beta/ps5tailscale-v1.0.3.elf"
+      "url": "https://github.com/atreus04-GG/ps5tailscale/releases/download/v1.0.3-beta/ps5tailscale-v1.0.3.elf",
+      "released": "2026-10-08T01:26:07Z"
     },
     {
       "id": "echostretch-kstuff-ng",
       "name": "kstuff-ng",
       "description": "",
       "filename": "kstuff.elf",
-      "version": "1.00",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf"
+      "version": "1.02",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
+      "released": "2026-12-02T00:31:12Z"
     },
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
@@ -23,7 +25,8 @@
       "description": "Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
       "filename": "GTAVI.UnlockFPS_v1.30.elf",
       "version": "1.30",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf"
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.30/GTAVI.UnlockFPS_v1.30.elf",
+      "released": "2026-12-01T11:59:19Z"
     },
     {
       "id": "imanrep-fc27squadupdater",
@@ -31,7 +34,8 @@
       "description": "FC27 Squad Updater [PPSA34015]",
       "filename": "fc27-squad-updater.elf",
       "version": "1.0.1",
-      "url": "https://github.com/imanrep/fc27squadupdater/releases/download/v1.0.1/fc27-squad-updater.elf"
+      "url": "https://github.com/imanrep/fc27squadupdater/releases/download/v1.0.1/fc27-squad-updater.elf",
+      "released": "2026-11-29T10:10:48Z"
     },
     {
       "id": "lilpez-lpz-framegen",
@@ -39,7 +43,8 @@
       "description": "Frame generation for GTA VI on a jailbroken base PS5: 30 -> 60 FPS with MihawkGen + Guard",
       "filename": "lpz_framegen.elf",
       "version": "1.2.1",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.2.1/lpz_framegen.elf"
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.2.1/lpz_framegen.elf",
+      "released": "2026-12-01T08:46:08Z"
     },
     {
       "id": "notmaj0r-prosperomgr",
@@ -47,7 +52,8 @@
       "description": "All-In-One manager for your PS5!",
       "filename": "ProsperoMgr.elf",
       "version": "1.2.1",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf"
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "released": "2026-11-15T07:24:29Z"
     },
     {
       "id": "rawalakshay-fps-monitor-panel",
@@ -55,7 +61,8 @@
       "description": "",
       "filename": "fps-monitor-1.0.0.elf",
       "version": "1.0.0",
-      "url": "https://github.com/rawalakshay/fps-monitor-panel/releases/download/v1.0.0/fps-monitor-1.0.0.elf"
+      "url": "https://github.com/rawalakshay/fps-monitor-panel/releases/download/v1.0.0/fps-monitor-1.0.0.elf",
+      "released": "2026-11-10T18:04:34Z"
     },
     {
       "id": "stonedmodder-prospero-menu",
@@ -63,7 +70,8 @@
       "description": "Community expandable overlay system for homebrewed PS5",
       "filename": "ProsperoMenu.elf",
       "version": "1.1.0",
-      "url": "https://github.com/StonedModder/Prospero-Menu/releases/download/v1.1.0/ProsperoMenu.elf"
+      "url": "https://github.com/StonedModder/Prospero-Menu/releases/download/v1.1.0/ProsperoMenu.elf",
+      "released": "2026-10-17T20:13:58Z"
     },
     {
       "id": "sub0x00001-octet",
@@ -71,15 +79,17 @@
       "description": "8BitDo Ultimate 2C and 8BitDo USB Wireless Adapter 2 as extra DualSense pads on a jailbroken PS5 (tested on 13.60). Also any Bluetooth pad through the adapter (DualSense, Switch Pro, GameSir G8...), Xbox 360 Wireless Receiver (pad or wheel), wired XInput and Switch Pro on USB. Rumble in PS4 games, up to 4 pads, settings page. Formerly padbridge.",
       "filename": "octet-2.1.0.elf",
       "version": "2.1.0",
-      "url": "https://github.com/sub0x00001/octet/releases/download/v2.1.0/octet-2.1.0.elf"
+      "url": "https://github.com/sub0x00001/octet/releases/download/v2.1.0/octet-2.1.0.elf",
+      "released": "2026-11-27T13:45:23Z"
     },
     {
       "id": "swordpdf-ps5-mvfg",
       "name": "ps5-mvfg",
       "description": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
       "filename": "auto-baseps5.elf",
-      "version": "0.5",
-      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5/auto-baseps5.elf"
+      "version": "0.5.1",
+      "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.5.1/auto-baseps5.elf",
+      "released": "2026-12-01T15:57:10Z"
     },
     {
       "id": "tsuramatsu1-apr-emu-updater",
@@ -87,7 +97,8 @@
       "description": "PS5 payload that keeps APR Emu up to date on installed titles, from a web interface on the console.",
       "filename": "apr_emu_updater_v2.0.6.elf",
       "version": "2.0.6",
-      "url": "https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf"
+      "url": "https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf",
+      "released": "2026-08-29T09:54:19Z"
     },
     {
       "id": "x1nons-prefbar",
@@ -95,15 +106,17 @@
       "description": "Standalone PS5 Performance Overlay",
       "filename": "Prefbar_V0.3.1.elf",
       "version": "0.3.1",
-      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf"
+      "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
+      "released": "2026-11-24T15:02:32Z"
     },
     {
       "id": "zizc3-vi-patch",
       "name": "VI-Patch",
       "description": "VI patches for PS5",
       "filename": "vi-patch.elf",
-      "version": "1.8",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.8/vi-patch.elf"
+      "version": "1.9",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9/vi-patch.elf",
+      "released": "2026-12-01T19:58:35Z"
     }
   ]
 }
