@@ -31,11 +31,11 @@
     {
       "id": "lilpez-lpz-framegen",
       "name": "LPZ-Framegen",
-      "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard",
+      "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
       "filename": "lpz_framegen.elf",
-      "version": "1.3.1",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.1/lpz_framegen.elf",
-      "released": "2026-12-02T12:29:22Z"
+      "version": "1.3.2",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.2/lpz_framegen.elf",
+      "released": "2026-12-03T14:20:45Z"
     },
     {
       "id": "notmaj0r-prosperomgr",
@@ -67,11 +67,11 @@
     {
       "id": "sub0x00001-octet",
       "name": "octet",
-      "description": "8BitDo Ultimate 2C and 8BitDo USB Wireless Adapter 2 as extra DualSense pads on a jailbroken PS5 (tested on 13.60). Also any Bluetooth pad through the adapter (DualSense, Switch Pro, GameSir G8...), Xbox 360 Wireless Receiver (pad or wheel), wired XInput and Switch Pro on USB. Rumble in PS4 games, up to 4 pads, settings page. Formerly padbridge.",
-      "filename": "octet-2.1.0.elf",
-      "version": "2.1.0",
-      "url": "https://github.com/sub0x00001/octet/releases/download/v2.1.0/octet-2.1.0.elf",
-      "released": "2026-11-27T13:45:23Z"
+      "description": "Controller adapters, receivers and USB pads as extra DualSense pads on a jailbroken PS5 (13.60): 8BitDo USB Wireless Adapter 2 (almost any Bluetooth pad), Xbox 360 Wireless Receiver (up to 4 pads or the Racing Wheel), 8BitDo Ultimate 2C dongle, wired XInput and Switch Pro. Rumble in PS4 games, up to 4 pads, settings page.",
+      "filename": "octet-2.2.0.elf",
+      "version": "2.2.0",
+      "url": "https://github.com/sub0x00001/octet/releases/download/v2.2.0/octet-2.2.0.elf",
+      "released": "2026-12-03T12:38:29Z"
     },
     {
       "id": "swordpdf-ps5-mvfg",
@@ -117,6 +117,15 @@
       "version": "0.7.6",
       "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
       "released": "2026-12-02T20:53:23Z"
+    },
+    {
+      "id": "aydencharles-onionhen",
+      "name": "onionHEN",
+      "description": "Yet another HEN enabler for jailbroken PS5",
+      "filename": "OnionHEN.elf",
+      "version": "1.0.0-beta2",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
+      "released": "2026-12-03T14:07:32Z"
     }
   ]
 }
