@@ -108,6 +108,15 @@
       "version": "1.9.1",
       "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
       "released": "2026-12-02T03:54:41Z"
+    },
+    {
+      "id": "holdmysocks-ps5-tailscale",
+      "name": "ps5-tailscale",
+      "description": "Tailscale for jailbroken PS5: reach the console over your tailnet for Remote Play and stream to it with Moonlight/Sunshine (unofficial)",
+      "filename": "tailscale-0.7.6.elf",
+      "version": "0.7.6",
+      "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
+      "released": "2026-12-02T20:53:23Z"
     }
   ]
 }
