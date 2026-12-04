@@ -6,18 +6,25 @@
       "name": "kstuff-ng",
       "description": "",
       "filename": "kstuff.elf",
-      "version": "1.02",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.02/kstuff.elf",
-      "released": "2026-12-02T00:31:12Z"
+      "version": "1.03",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
+      "author": "EchoStretch",
+      "source": "https://github.com/EchoStretch/kstuff-ng",
+      "last_update": "2026-12-03",
+      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701"
     },
     {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
-      "description": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "description": "ViceTuner - Unlock FPS/FrameGen and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
       "filename": "GTAVI.UnlockFPS_v1.32.elf",
       "version": "1.32",
       "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v1.32/GTAVI.UnlockFPS_v1.32.elf",
-      "released": "2026-12-02T14:10:28Z"
+      "author": "HSgod",
+      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "last_update": "2026-12-02",
+      "checksum": "4bd91739f26f1ac02bd8ca89ff2daccf1131e7b15ef500e7b3c8a62bde320992",
+      "details_url": "https://raw.githubusercontent.com/HSgod/ps5-fpsunlocker-gta6/main/README.md"
     },
     {
       "id": "imanrep-fc27squadupdater",
@@ -26,16 +33,24 @@
       "filename": "fc27-squad-updater.elf",
       "version": "1.0.1",
       "url": "https://github.com/imanrep/fc27squadupdater/releases/download/v1.0.1/fc27-squad-updater.elf",
-      "released": "2026-11-29T10:10:48Z"
+      "author": "imanrep",
+      "source": "https://github.com/imanrep/fc27squadupdater",
+      "last_update": "2026-11-29",
+      "checksum": "12c7dae9558f949c5048a2ff3cd0f642a7a07c8441601fa8c8560a16f18e4edc",
+      "details_url": "https://raw.githubusercontent.com/imanrep/fc27squadupdater/main/README.md"
     },
     {
       "id": "lilpez-lpz-framegen",
       "name": "LPZ-Framegen",
       "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
       "filename": "lpz_framegen.elf",
-      "version": "1.3.2",
-      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.2/lpz_framegen.elf",
-      "released": "2026-12-03T14:20:45Z"
+      "version": "1.3.3",
+      "url": "https://github.com/Lilpez/LPZ-Framegen/releases/download/v1.3.3/lpz_framegen.elf",
+      "author": "Lilpez",
+      "source": "https://github.com/Lilpez/LPZ-Framegen",
+      "last_update": "2026-12-03",
+      "checksum": "5eec7e41b02d955b07a0c2c146a424a6ba47f5770d4c8f8e2ed782cbdfada04b",
+      "details_url": "https://raw.githubusercontent.com/Lilpez/LPZ-Framegen/main/README.md"
     },
     {
       "id": "notmaj0r-prosperomgr",
@@ -44,7 +59,11 @@
       "filename": "ProsperoMgr.elf",
       "version": "1.2.1",
       "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
-      "released": "2026-11-15T07:24:29Z"
+      "author": "notmaj0r",
+      "source": "https://github.com/notmaj0r/ProsperoMgr",
+      "last_update": "2026-11-15",
+      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
+      "details_url": "https://raw.githubusercontent.com/notmaj0r/ProsperoMgr/main/README.md"
     },
     {
       "id": "rawalakshay-fps-monitor-panel",
@@ -53,7 +72,11 @@
       "filename": "fps-monitor-1.0.0.elf",
       "version": "1.0.0",
       "url": "https://github.com/rawalakshay/fps-monitor-panel/releases/download/v1.0.0/fps-monitor-1.0.0.elf",
-      "released": "2026-11-10T18:04:34Z"
+      "author": "rawalakshay",
+      "source": "https://github.com/rawalakshay/fps-monitor-panel",
+      "last_update": "2026-11-10",
+      "checksum": "f8b0e972926ffff408e0ebe0fb9e61195c3fdf6a8bd1370fc635cdf5aa3d757f",
+      "details_url": "https://raw.githubusercontent.com/rawalakshay/fps-monitor-panel/main/README.md"
     },
     {
       "id": "stonedmodder-prospero-menu",
@@ -62,7 +85,11 @@
       "filename": "ProsperoMenu.elf",
       "version": "1.1.0",
       "url": "https://github.com/StonedModder/Prospero-Menu/releases/download/v1.1.0/ProsperoMenu.elf",
-      "released": "2026-10-17T20:13:58Z"
+      "author": "StonedModder",
+      "source": "https://github.com/StonedModder/Prospero-Menu",
+      "last_update": "2026-10-17",
+      "checksum": "1164262193931eb99cb61cd8e6414db9ff2d2cee93c74f523c5ebafae933c43e",
+      "details_url": "https://raw.githubusercontent.com/StonedModder/Prospero-Menu/main/README.md"
     },
     {
       "id": "sub0x00001-octet",
@@ -71,7 +98,11 @@
       "filename": "octet-2.2.0.elf",
       "version": "2.2.0",
       "url": "https://github.com/sub0x00001/octet/releases/download/v2.2.0/octet-2.2.0.elf",
-      "released": "2026-12-03T12:38:29Z"
+      "author": "sub0x00001",
+      "source": "https://github.com/sub0x00001/octet",
+      "last_update": "2026-12-03",
+      "checksum": "0a05fab160a53cc19e7e46e1f365eec55c38ae9f8019159091787b75d7722562",
+      "details_url": "https://raw.githubusercontent.com/sub0x00001/octet/main/README.md"
     },
     {
       "id": "swordpdf-ps5-mvfg",
@@ -80,7 +111,11 @@
       "filename": "auto-baseps5.elf",
       "version": "0.8",
       "url": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.8/auto-baseps5.elf",
-      "released": "2026-12-02T16:25:33Z"
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-mvfg",
+      "last_update": "2026-12-02",
+      "checksum": "31599d196855e5ce5c8e1bf7ca1edb0b0296d5866d39f899d6e909d1985339d4",
+      "details_url": "https://raw.githubusercontent.com/Swordpdf/ps5-mvfg/main/README.md"
     },
     {
       "id": "tsuramatsu1-apr-emu-updater",
@@ -89,7 +124,11 @@
       "filename": "apr_emu_updater_v2.0.6.elf",
       "version": "2.0.6",
       "url": "https://github.com/tsuramatsu1/apr-emu-updater/releases/download/v2.0.6/apr_emu_updater_v2.0.6.elf",
-      "released": "2026-08-29T09:54:19Z"
+      "author": "tsuramatsu1",
+      "source": "https://github.com/tsuramatsu1/apr-emu-updater",
+      "last_update": "2026-08-29",
+      "checksum": "4f04464283a6a551883e40e36b59134ecad0e38ecbb7ea89cbec3f91a3bd9122",
+      "details_url": "https://raw.githubusercontent.com/tsuramatsu1/apr-emu-updater/main/README.md"
     },
     {
       "id": "x1nons-prefbar",
@@ -98,16 +137,24 @@
       "filename": "Prefbar_V0.3.1.elf",
       "version": "0.3.1",
       "url": "https://github.com/X1NONs/PrefBar/releases/download/v0.3.1/Prefbar_V0.3.1.elf",
-      "released": "2026-11-24T15:02:32Z"
+      "author": "X1NONs",
+      "source": "https://github.com/X1NONs/PrefBar",
+      "last_update": "2026-11-24",
+      "checksum": "b876836d4597e28e519ae6bc80df0eeceefde2e8648491c66d4983a779dff134",
+      "details_url": "https://raw.githubusercontent.com/X1NONs/PrefBar/main/README.md"
     },
     {
       "id": "zizc3-vi-patch",
       "name": "VI-Patch",
       "description": "VI patches for PS5",
       "filename": "vi-patch.elf",
-      "version": "1.9.1",
-      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.1/vi-patch.elf",
-      "released": "2026-12-02T03:54:41Z"
+      "version": "1.9.2",
+      "url": "https://github.com/ZiZc3/VI-Patch/releases/download/v1.9.2/vi-patch.elf",
+      "author": "ZiZc3",
+      "source": "https://github.com/ZiZc3/VI-Patch",
+      "last_update": "2026-12-03",
+      "checksum": "5b03645fd5d0e152eca5b7cb4bb81b2ab3fa55af9f99ce4ed5082aeacc97ad05",
+      "details_url": "https://raw.githubusercontent.com/ZiZc3/VI-Patch/main/README.md"
     },
     {
       "id": "holdmysocks-ps5-tailscale",
@@ -116,7 +163,11 @@
       "filename": "tailscale-0.7.6.elf",
       "version": "0.7.6",
       "url": "https://github.com/holdmysocks/ps5-tailscale/releases/download/v0.7.6/tailscale-0.7.6.elf",
-      "released": "2026-12-02T20:53:23Z"
+      "author": "holdmysocks",
+      "source": "https://github.com/holdmysocks/ps5-tailscale",
+      "last_update": "2026-12-02",
+      "checksum": "00bfee616f4969ed8dbbb456c43111a3ceac4929148da42130498dbe3de1f66a",
+      "details_url": "https://raw.githubusercontent.com/holdmysocks/ps5-tailscale/main/README.md"
     },
     {
       "id": "aydencharles-onionhen",
@@ -125,7 +176,11 @@
       "filename": "OnionHEN.elf",
       "version": "1.0.0-beta2",
       "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta2/OnionHEN.elf",
-      "released": "2026-12-03T14:07:32Z"
+      "author": "aydencharles",
+      "source": "https://github.com/aydencharles/onionHEN",
+      "last_update": "2026-12-03",
+      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
+      "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md"
     }
   ]
 }
