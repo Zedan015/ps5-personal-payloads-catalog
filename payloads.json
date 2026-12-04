@@ -2,18 +2,6 @@
   "name": "Personal Repository",
   "payloads": [
     {
-      "id": "echostretch-kstuff-ng",
-      "name": "kstuff-ng",
-      "description": "",
-      "filename": "kstuff.elf",
-      "version": "1.03",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.03/kstuff.elf",
-      "author": "EchoStretch",
-      "source": "https://github.com/EchoStretch/kstuff-ng",
-      "last_update": "2026-12-03",
-      "checksum": "f14010100ae5eff5c198f28e66cbe93e5f00c6fc3a276036025ea1e414e3c701"
-    },
-    {
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
       "description": "ViceTuner - Unlock FPS/FrameGen and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
