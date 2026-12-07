@@ -5,13 +5,13 @@
       "id": "hsgod-ps5-fpsunlocker-gta6",
       "name": "ps5-fpsunlocker-gta6",
       "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "filename": "ViceTuner_v2.1.0.elf",
-      "version": "2.1.0",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.0/ViceTuner_v2.1.0.elf",
+      "filename": "ViceTuner_v2.1.1.elf",
+      "version": "2.1.1",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.1.1/ViceTuner_v2.1.1.elf",
       "author": "HSgod",
       "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
-      "last_update": "2026-12-06",
-      "checksum": "96fa56c7915721136f6270efa15aefb833fe765363f57b12b42246f78c16a505",
+      "last_update": "2026-12-07",
+      "checksum": "8378200a9e42f173d530dd6a0f5ba1970518712f2a8f32e0c2dc1cb53661e639",
       "details_url": "https://raw.githubusercontent.com/HSgod/ps5-fpsunlocker-gta6/main/README.md"
     },
     {
@@ -208,6 +208,32 @@
       "last_update": "2026-10-19",
       "checksum": "6ba14304946055f556adc1e495ebc3439bab7b9b66376f59b6c2c33618c6ad16",
       "details_url": "https://raw.githubusercontent.com/abhi245y/spotless/main/README.md"
+    },
+    {
+      "id": "hadobedo-ps5-freesync-vrr-unlock-vrr-on",
+      "name": "vrr-on",
+      "description": "Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0(b) + VRR on FW 5.00 and older.",
+      "filename": "vrr-on.elf",
+      "version": "1.1",
+      "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/download/v1.1/vrr-on.elf",
+      "author": "hadobedo",
+      "source": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
+      "last_update": "2026-12-05",
+      "checksum": "7968cbcee03fa5ceb20f413ef7c6847c77762e4f13d223952e76c3eb07282742",
+      "details_url": "https://raw.githubusercontent.com/hadobedo/ps5-freesync-vrr-unlock/main/README.md"
+    },
+    {
+      "id": "hadobedo-ps5-freesync-vrr-unlock-vrr-probe",
+      "name": "vrr-probe",
+      "description": "Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0(b) + VRR on FW 5.00 and older.",
+      "filename": "vrr-probe.elf",
+      "version": "1.1",
+      "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/download/v1.1/vrr-probe.elf",
+      "author": "hadobedo",
+      "source": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
+      "last_update": "2026-12-05",
+      "checksum": "498f32c49f8fe125173e64fb058f014942313c6c8ebae138370b4092878eccff",
+      "details_url": "https://raw.githubusercontent.com/hadobedo/ps5-freesync-vrr-unlock/main/README.md"
     }
   ]
 }
