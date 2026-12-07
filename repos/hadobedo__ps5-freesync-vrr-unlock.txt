@@ -1,0 +1,1 @@
+https://github.com/hadobedo/ps5-freesync-vrr-unlock#vrr-on.elf,vrr-probe.elf
