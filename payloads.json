@@ -187,13 +187,13 @@
       "id": "xxbneutzernamexx-ps5-cleanup",
       "name": "PS5-Cleanup",
       "description": "Clean up a jailbroken PS5 like new, no reinstall.",
-      "filename": "ps5cleanup_v1.6.elf",
-      "version": "1.6",
-      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.6/ps5cleanup_v1.6.elf",
+      "filename": "ps5cleanup_v1.7.elf",
+      "version": "1.7",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup/releases/download/v1.7/ps5cleanup_v1.7.elf",
       "author": "xXBneutzerNameXx",
       "source": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
-      "last_update": "2026-12-07",
-      "checksum": "41e4bea53f211b99a5611d82a7c77ff356d89849a141833380307e2be1b36e81",
+      "last_update": "2026-12-09",
+      "checksum": "95805443e3a1bd5e4187dcdd4b30d6edab26e865b7d05590b9d98e1759cb0a3e",
       "details_url": "https://raw.githubusercontent.com/xXBneutzerNameXx/PS5-Cleanup/main/README.md"
     },
     {
@@ -234,6 +234,19 @@
       "last_update": "2026-12-08",
       "checksum": "9cbb1fa4857a2323791d2888385d417f2c0471bf3ae6bfcc5b28757ef6de091c",
       "details_url": "https://raw.githubusercontent.com/hadobedo/ps5-freesync-vrr-unlock/main/README.md"
+    },
+    {
+      "id": "itsjokerzz-nexhen-nexhen-ps5",
+      "name": "nexHEN-PS5",
+      "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
+      "filename": "nexHEN-PS5.elf",
+      "version": "1.00",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.00/nexHEN-PS5.elf",
+      "author": "ItsJokerZz",
+      "source": "https://github.com/ItsJokerZz/nexHEN",
+      "last_update": "2026-12-08",
+      "checksum": "197bf3959d973f1b159c1b3acb9f00dd98e0657864d4c19a592304fd994077b0",
+      "details_url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/main/README.md"
     }
   ]
 }
