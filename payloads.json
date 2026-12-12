@@ -2,17 +2,17 @@
   "name": "Personal Repository",
   "payloads": [
     {
-      "id": "hsgod-ps5-fpsunlocker-gta6",
-      "name": "ps5-fpsunlocker-gta6",
-      "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "filename": "ViceTuner_v2.2.0.elf",
-      "version": "2.2.0",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/download/v2.2.0/ViceTuner_v2.2.0.elf",
+      "id": "hsgod-vicetuner",
+      "name": "ViceTuner",
+      "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+      "filename": "ViceTuner_v2.3.0.elf",
+      "version": "2.3.0",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.0/ViceTuner_v2.3.0.elf",
       "author": "HSgod",
-      "source": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
-      "last_update": "2026-12-09",
-      "checksum": "8a3ddf04cc24740feee3da2be12aae299b74ce308fcb3d97ab1fde409b9d9b46",
-      "details_url": "https://raw.githubusercontent.com/HSgod/ps5-fpsunlocker-gta6/main/README.md"
+      "source": "https://github.com/HSgod/ViceTuner",
+      "last_update": "2026-12-11",
+      "checksum": "61e41f3c9a4f1509611fc8e367fc96123b9d77dabb429dfbd9eb797cefe7ac63",
+      "details_url": "https://raw.githubusercontent.com/HSgod/ViceTuner/main/README.md"
     },
     {
       "id": "imanrep-fc27squadupdater",
@@ -162,25 +162,25 @@
       "name": "onionHEN",
       "description": "Yet another toolbox for jailbroken PS5",
       "filename": "OnionHEN.elf",
-      "version": "1.0.0-beta5",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta5/OnionHEN.elf",
+      "version": "1.0.0-beta6",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta6/OnionHEN.elf",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN",
-      "last_update": "2026-12-10",
-      "checksum": "ee7335fc41cffdcd7702f0db141aaaba7c51fab96a1e485f6ec4f063e8bfa051",
+      "last_update": "2026-12-11",
+      "checksum": "59df71ea09c878cd881c64ab727c57894ae02f50ca1dab1652df52c8dde0c4b8",
       "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md"
     },
     {
       "id": "knutwurst-ps5-patchdl",
       "name": "ps5-patchdl",
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
-      "filename": "patchdl_0.3.15.elf",
-      "version": "0.3.15",
-      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.15/patchdl_0.3.15.elf",
+      "filename": "patchdl_0.3.16.elf",
+      "version": "0.3.16",
+      "url": "https://github.com/knutwurst/ps5-patchdl/releases/download/v0.3.16/patchdl_0.3.16.elf",
       "author": "knutwurst",
       "source": "https://github.com/knutwurst/ps5-patchdl",
-      "last_update": "2026-12-10",
-      "checksum": "c992687dab04802df887213a745aa52035e62f31fa78f99b1b0dda1ac141c8ed",
+      "last_update": "2026-12-12",
+      "checksum": "2a8396ee08da771d6dca41a26d4a2242e12737ac2d37844b2f9ba9728b59bd40",
       "details_url": "https://raw.githubusercontent.com/knutwurst/ps5-patchdl/main/README.md"
     },
     {
@@ -247,6 +247,19 @@
       "last_update": "2026-12-09",
       "checksum": "d4e5c8bcd550c7a7c23605956150e5b265505a59e83fde33406493e01676e7d1",
       "details_url": "https://raw.githubusercontent.com/ItsJokerZz/nexHEN/main/README.md"
+    },
+    {
+      "id": "maxjivi05-ps5-tools",
+      "name": "PS5-Tools",
+      "description": "Save backup, payload manager, file manager and remote access for jailbroken PS5 consoles, with an Android companion app",
+      "filename": "ps5-tools.elf",
+      "version": "1.0.50",
+      "url": "https://github.com/maxjivi05/PS5-Tools/releases/download/v1.0.50/ps5-tools.elf",
+      "author": "maxjivi05",
+      "source": "https://github.com/maxjivi05/PS5-Tools",
+      "last_update": "2026-12-12",
+      "checksum": "954d8e72822782be9a1aaf0def2a611e3a5012320d8f6390015c96f62c972632",
+      "details_url": "https://raw.githubusercontent.com/maxjivi05/PS5-Tools/main/README.md"
     }
   ]
 }
