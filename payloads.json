@@ -5,13 +5,13 @@
       "id": "hsgod-vicetuner",
       "name": "ViceTuner",
       "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
-      "filename": "ViceTuner_v2.3.1.elf",
-      "version": "2.3.1",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.1/ViceTuner_v2.3.1.elf",
+      "filename": "ViceTuner_v2.3.2.elf",
+      "version": "2.3.2",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.3.2/ViceTuner_v2.3.2.elf",
       "author": "HSgod",
       "source": "https://github.com/HSgod/ViceTuner",
-      "last_update": "2026-12-13",
-      "checksum": "3d420197ae7cfdf60c49d12a2f5cd4dc2b1d72d5d42f8cc8d4b0e70d86f78c3f",
+      "last_update": "2026-12-14",
+      "checksum": "530488763e8f0dcc3c4013d84cacf8d1ddac845cfe45d3b687cf53b81fb53fb4",
       "details_url": "https://raw.githubusercontent.com/HSgod/ViceTuner/main/README.md"
     },
     {
@@ -162,12 +162,12 @@
       "name": "onionHEN",
       "description": "Yet another toolbox for jailbroken PS5",
       "filename": "OnionHEN.elf",
-      "version": "1.0.0-beta7",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta7/OnionHEN.elf",
+      "version": "1.0.0-beta8",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN",
-      "last_update": "2026-12-13",
-      "checksum": "7a3dcbaef129e78a1bac3a5b7044ba8ff1fcb03a1e762a00ef32ab5a638e993b",
+      "last_update": "2026-12-14",
+      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
       "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md"
     },
     {
@@ -253,12 +253,12 @@
       "name": "PS5-Tools",
       "description": "Save backup, payload manager, file manager and remote access for jailbroken PS5 consoles, with an Android companion app",
       "filename": "ps5-tools.elf",
-      "version": "1.0.53",
-      "url": "https://github.com/maxjivi05/PS5-Tools/releases/download/v1.0.53/ps5-tools.elf",
+      "version": "1.0.54",
+      "url": "https://github.com/maxjivi05/PS5-Tools/releases/download/v1.0.54/ps5-tools.elf",
       "author": "maxjivi05",
       "source": "https://github.com/maxjivi05/PS5-Tools",
       "last_update": "2026-12-13",
-      "checksum": "065ace4c87a92a12cb5cbc99fd3e8ee420047ee7ce47e6e8888e686b06fcc62b",
+      "checksum": "a9aa021624065563789b07aa18c63c47ed33077228cecfbf5936cc43e3d1bcae",
       "details_url": "https://raw.githubusercontent.com/maxjivi05/PS5-Tools/main/README.md"
     }
   ]
