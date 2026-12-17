@@ -145,19 +145,6 @@
       "details_url": "https://raw.githubusercontent.com/holdmysocks/ps5-tailscale/main/README.md"
     },
     {
-      "id": "aydencharles-onionhen",
-      "name": "onionHEN",
-      "description": "Yet another toolbox for jailbroken PS5",
-      "filename": "OnionHEN.elf",
-      "version": "1.0.0-beta9",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
-      "author": "aydencharles",
-      "source": "https://github.com/aydencharles/onionHEN",
-      "last_update": "2026-12-17",
-      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
-      "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md"
-    },
-    {
       "id": "knutwurst-ps5-patchdl",
       "name": "ps5-patchdl",
       "description": "Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.",
@@ -195,32 +182,6 @@
       "last_update": "2026-10-19",
       "checksum": "6ba14304946055f556adc1e495ebc3439bab7b9b66376f59b6c2c33618c6ad16",
       "details_url": "https://raw.githubusercontent.com/abhi245y/spotless/main/README.md"
-    },
-    {
-      "id": "hadobedo-ps5-freesync-vrr-unlock-vrr-on",
-      "name": "vrr-on",
-      "description": "Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0(b) + VRR on FW 5.00 and older.",
-      "filename": "vrr-on.elf",
-      "version": "1.3.2",
-      "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/download/v1.3.2/vrr-on.elf",
-      "author": "hadobedo",
-      "source": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
-      "last_update": "2026-12-09",
-      "checksum": "81c4e30f4306defc612d473c9323ba6a5c4e39564b1b1b4a43dafa5226f8e4fd",
-      "details_url": "https://raw.githubusercontent.com/hadobedo/ps5-freesync-vrr-unlock/main/README.md"
-    },
-    {
-      "id": "hadobedo-ps5-freesync-vrr-unlock-vrr-probe",
-      "name": "vrr-probe",
-      "description": "Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0(b) + VRR on FW 5.00 and older.",
-      "filename": "vrr-probe.elf",
-      "version": "1.3.2",
-      "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock/releases/download/v1.3.2/vrr-probe.elf",
-      "author": "hadobedo",
-      "source": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
-      "last_update": "2026-12-09",
-      "checksum": "cd2f0376426d031daed60ad769cbdd2632965af478356a871c776a3c5b059ab7",
-      "details_url": "https://raw.githubusercontent.com/hadobedo/ps5-freesync-vrr-unlock/main/README.md"
     },
     {
       "id": "itsjokerzz-nexhen-nexhen-ps5",
