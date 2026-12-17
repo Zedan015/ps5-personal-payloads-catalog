@@ -162,12 +162,12 @@
       "name": "onionHEN",
       "description": "Yet another toolbox for jailbroken PS5",
       "filename": "OnionHEN.elf",
-      "version": "1.0.0-beta8",
-      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta8/OnionHEN.elf",
+      "version": "1.0.0-beta9",
+      "url": "https://github.com/aydencharles/onionHEN/releases/download/v1.0.0-beta9/OnionHEN.elf",
       "author": "aydencharles",
       "source": "https://github.com/aydencharles/onionHEN",
-      "last_update": "2026-12-14",
-      "checksum": "599f722ddceb07c9d7f926d9676f3bbddb8846c17adf51969d36e97f2cce8705",
+      "last_update": "2026-12-17",
+      "checksum": "f2d4877d42f0a8ecb5595772eea76ecc415da4a71084e89151d745adf32c5515",
       "details_url": "https://raw.githubusercontent.com/aydencharles/onionHEN/main/README.md"
     },
     {
@@ -273,6 +273,19 @@
       "last_update": "2026-08-04",
       "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "details_url": "https://raw.githubusercontent.com/drakmor/nanoDNS/main/README.md"
+    },
+    {
+      "id": "chewlord76-garlic-savehub",
+      "name": "garlic-savehub",
+      "description": "100% standalone on-console PS5 Save Downloader, Brand-New Slot Creator & PC-to-PS5 Converter (FW 13.60 Relapse, BearSSL 0.6)",
+      "filename": "garlic-savehub.elf",
+      "version": "1.0.0",
+      "url": "https://github.com/chewlord76/garlic-savehub/releases/download/v1.0.0/garlic-savehub.elf",
+      "author": "chewlord76",
+      "source": "https://github.com/chewlord76/garlic-savehub",
+      "last_update": "2026-12-17",
+      "checksum": "09942b38ea898c0917cde85e7478bd6b89e9672cd03d37b4ea64e7b8816a89ce",
+      "details_url": "https://raw.githubusercontent.com/chewlord76/garlic-savehub/main/README.md"
     }
   ]
 }
