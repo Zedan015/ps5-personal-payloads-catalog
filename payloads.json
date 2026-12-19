@@ -162,12 +162,12 @@
       "name": "PS5-Tools",
       "description": "Save backup, payload manager, file manager and remote access for jailbroken PS5 consoles, with an Android companion app",
       "filename": "ps5-tools.elf",
-      "version": "1.0.56",
-      "url": "https://github.com/maxjivi05/PS5-Tools/releases/download/v1.0.56/ps5-tools.elf",
+      "version": "1.0.60",
+      "url": "https://github.com/maxjivi05/PS5-Tools/releases/download/v1.0.60/ps5-tools.elf",
       "author": "maxjivi05",
       "source": "https://github.com/maxjivi05/PS5-Tools",
-      "last_update": "2026-12-16",
-      "checksum": "972bc5e5a08b28c6e436eee83c9d4392f63161f4afe57f43432056e5fdcaaa2f",
+      "last_update": "2026-12-18",
+      "checksum": "aec4a729b20e58a49d5230fd84808f696f2a1501a7d977a767bc2d500d092d1b",
       "details_url": "https://raw.githubusercontent.com/maxjivi05/PS5-Tools/main/README.md"
     },
     {
@@ -188,13 +188,26 @@
       "name": "garlic-savehub",
       "description": "100% standalone on-console PS5 Save Downloader, Brand-New Slot Creator & PC-to-PS5 Converter (FW 13.60 Relapse, BearSSL 0.6)",
       "filename": "garlic-savehub.elf",
-      "version": "1.0.0",
-      "url": "https://github.com/chewlord76/garlic-savehub/releases/download/v1.0.0/garlic-savehub.elf",
+      "version": "2.0.0",
+      "url": "https://github.com/chewlord76/garlic-savehub/releases/download/v2.0.0/garlic-savehub.elf",
       "author": "chewlord76",
       "source": "https://github.com/chewlord76/garlic-savehub",
-      "last_update": "2026-12-17",
-      "checksum": "09942b38ea898c0917cde85e7478bd6b89e9672cd03d37b4ea64e7b8816a89ce",
+      "last_update": "2026-12-18",
+      "checksum": "abdf21fde92869d0b1097a5ac990b37692ccd8c33259bb420f558ddcb1a7fe7b",
       "details_url": "https://raw.githubusercontent.com/chewlord76/garlic-savehub/main/README.md"
+    },
+    {
+      "id": "maksio2019-ps5-spotify-card",
+      "name": "ps5-spotify-card",
+      "description": "Spotify in the PS5's own music card on jailbroken consoles, no PSN needed",
+      "filename": "spotify-card.elf",
+      "version": "0.1.1-beta",
+      "url": "https://github.com/Maksio2019/ps5-spotify-card/releases/download/v0.1.1-beta/spotify-card.elf",
+      "author": "Maksio2019",
+      "source": "https://github.com/Maksio2019/ps5-spotify-card",
+      "last_update": "2026-12-19",
+      "checksum": "a0e1e577ec215e400541a874ccceb3fe485ee12ea386037f182a9327f82590fd",
+      "details_url": "https://raw.githubusercontent.com/Maksio2019/ps5-spotify-card/main/README.md"
     }
   ]
 }
